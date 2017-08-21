@@ -83,3 +83,34 @@ git fetch --all
 ```
 
 git pull - zaciaga wszystkie komity z danego brancha na serwerze
+
+### branche
+
+- utworzenie brancha
+
+```
+git branch <nazwa_bancha>
+```
+
+- przejscie na branch (zmiana wskaźnika HEAD)
+
+```
+git checkout <nazwa_bancha>
+```
+
+- merge do mastera nowego brancha
+
+```
+git checkout master
+git merge <nazwa_bancha>
+```
+
+- git rebase - sprawia ze nasza historia jest bardziej przejrzysta, zmienia baza dla brancha
+
+sluzy do uzgadniania tego z w master i naszym branchem
+
+unikamy operacyjnym, nic nie mówiacych komunikatów w historii gita
+
+```
+git rebase master
+```
