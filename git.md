@@ -48,3 +48,20 @@ git clone
 ```
 git log	
 ```
+
+
+### wycofywanie zmian
+
+- cofnięcie sie w repozytorium
+
+```
+git checkout <hash>
+
+git checkout master
+```
+
+- wycofanie zmian w repozytorium
+
+```
+git reset <hash> --soft/mixed/hard
+```
