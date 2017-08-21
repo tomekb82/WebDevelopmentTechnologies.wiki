@@ -5,7 +5,7 @@
 
 - mogą być uruchamiane jeden po drugim (w łańcuchu)
 
-
+```
 module: {
    preloaders: [],
    loaders:[
@@ -20,3 +20,4 @@ module: {
    postloaders: []
 
 }
+```
