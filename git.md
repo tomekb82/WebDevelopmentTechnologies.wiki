@@ -17,3 +17,32 @@ git branch - tworzy, listuje lub usuwa galezie
 git merge - laczy dwa lub wiecej galezi
 
 git rebase
+
+### konfiguracja
+
+```
+git config --global user.name "Adam Nowak"
+git config --global user.email "adam.nowak@pw.pl"
+```   
+
+### inicjalizacja repozytorium
+
+- nowe repozytorium
+
+```
+git init
+```
+
+- istniejące repozytorium
+
+```
+git clone
+```
+	
+- ignorowanie: .gitignore
+
+- pokaz logi komitów
+
+```
+git log	
+```
