@@ -12,8 +12,27 @@
 
      webpack ver2
 	 
-### Webpack
+### ogólne info
 
 - narzedzie budujace projekt (nie tylko .js)	 
 
 - umozliwia przetwarzenia plików styli, czcionek, plików statycznych
+
+### instalacja
+
+- zainstaluj nodejs
+
+- zainstaluj wersję v2 (domyslnie sciagana v1)
+
+```
+npm install webpack@2.1.0-beta.15 -g
+```
+
+### użycie webpack - HelloWorld
+
+```
+webpack app.js app.bundle.js
+
+node app.bundle.js
+
+```
