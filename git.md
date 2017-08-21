@@ -65,3 +65,21 @@ git checkout master
 ```
 git reset <hash> --soft/mixed/hard
 ```
+
+### zdalne repozytorium
+
+- wypchniecie zmiany na zdalny serwer
+
+```
+git push
+```
+
+- pobieranie danych z serwerwa
+
+git fetch - pobierz wszystkie komity ze zdalengo serwera
+
+```
+git fetch --all
+```
+
+git pull - zaciaga wszystkie komity z danego brancha na serwerze
