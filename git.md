@@ -1,3 +1,5 @@
+- weryfikacja komend git www: onlywei.github.io/explain-git-with-d3/#zen
+
 ### polecenia
 
 git init - tworzy nowe repo
