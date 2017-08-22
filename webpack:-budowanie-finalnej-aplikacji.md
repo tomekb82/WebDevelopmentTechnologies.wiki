@@ -66,3 +66,29 @@ loaders:[
 ```
 
 - kompilacja stylów (loadery styli) warto przeniesc ze wspolnej konfiguracji do konfiguacji produkcyjnej
+
+
+
+### zmiana działania aplikacji w zależności od trybu (DEVEL<PROD)
+
+- DefinePlugin
+
+```
+const DefinePlugin = require('webpack/lib/DefinePlugin');
+
+plugins:[
+	new DefinePlugin({
+		'ENV': JSON.stringify('develop'),
+		'API_URL': JSON.stringify('localhost:3000')
+	})
+]
+```
+
+- wykorzystanie zmiennej
+
+```
+  this.test = ENV;
+
+```
+
+
