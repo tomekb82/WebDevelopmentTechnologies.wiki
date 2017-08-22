@@ -70,3 +70,8 @@ devServer: {
 	},
 	stats: 'errors-only'
 }
+
+"scripts": {
+  ...
+  "develop" : "webpack-dev-server --config config/webpack.config.js --watch --inline"
+}
