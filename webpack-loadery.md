@@ -60,7 +60,8 @@ eslintrc.json:
 ```
 {
 	"parserOptions" : {
-		"ecmaVersion": 6
+		"ecmaVersion": 6,
+                "sourceType": module
 	},
 	"rules": {
 		"semi": 2 // 2-błąd, 1-ostrzezenie
