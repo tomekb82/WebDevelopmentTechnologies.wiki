@@ -68,3 +68,69 @@ eslintrc.json:
 	}
 }
 ```
+
+### loadery stylów
+
+- typy:
+
+style(style-loader)
+
+css(css-loader)
+
+sass(saas-loader, node-sass)
+
+- instalacja
+
+```
+npm install style-loader css-loader --save_dev
+npm install sass-loader node-sass --save_dev
+```
+
+- konfiguracja webpack
+
+```
+loaders: [
+	{
+		test: /\.scss&/,
+		loaders: ['style', 'css', 'sass'],
+		exclude: /(node_modules)/
+	}
+]
+```
+
+- aby wykorzystac musimy dolaczyc plik stylow w pliku .js
+
+```
+require('./app.scss')
+...
+```
+
+### oddzielenie js od css
+
+- plugin extract-text-webpack-plugin: oddzielenie js od css
+
+```
+npm install extract-webpack-plugin --save_dev
+```
+
+- konfiguracja
+
+```
+const ExtractTextPlugin = require('extract-text-webpack-plugin');
+
+plugins:[
+
+	new ExtractTextPlugin('[name].[chunkhash].css')
+]
+...
+
+loaders: [
+	{
+		test: /\.scss&/,
+		loader: ExtractTextPlugin.extract('style', 'css!sass'),
+		exclude: /(node_modules)/
+	}
+]
+
+]
+```
