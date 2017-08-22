@@ -110,7 +110,7 @@ require('./app.scss')
 - plugin extract-text-webpack-plugin: oddzielenie js od css
 
 ```
-npm install extract-webpack-plugin --save_dev
+npm install extract-text-webpack-plugin --save_dev
 ```
 
 - konfiguracja
