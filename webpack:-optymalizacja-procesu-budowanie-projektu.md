@@ -1,4 +1,6 @@
 
+
+
 ### optymalizacja procesu budowanie projektu
 
 - dodajemy nowy punkt wejścia w webpack - aby zewnętrzne biblioteki były ładowane poza aplikacja
@@ -36,3 +38,5 @@ plugins: {
 	verbose: true
   })
 }
+```
+
