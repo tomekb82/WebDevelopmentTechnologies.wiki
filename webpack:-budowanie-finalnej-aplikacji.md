@@ -37,3 +37,32 @@ module.exports = webpackMerge(config, {
 
 });
 ```
+
+### dodawanie wtyczki adnotacji
+
+- przydatna w trybie prod , bo po minifikacji jest problem ze zmiennymi
+
+dodajemy adnotacje, nie trzeba dodawac nazw zmiennych jak ponizej
+```
+.config(/*ngInject*/($stateProvider, $urlRouterProvider}))
+```
+ zamiast
+ ```
+.config([sdfs,sdfds]($stateProvider, $urlRouterProvider}))
+```
+
+- instalacja
+```
+npm install ng-annotate-loader --save-dev
+```
+
+```
+loaders:[
+	{   
+		test: /\.js$/,
+		loaders:['ng-annotate']
+	}
+]
+```
+
+- kompilacja stylów (loadery styli) warto przeniesc ze wspolnej konfiguracji do konfiguacji produkcyjnej
