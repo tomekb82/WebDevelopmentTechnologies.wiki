@@ -40,3 +40,19 @@ plugins: {
 }
 ```
 
+### optymalizacja procesu kompilacji projektu
+
+- wykorzystywane w przypadku gdy wspoldzielimy pewien fragment kodow (np.serwisy wiele razy importowane w kodzie)
+
+```
+const webpack = rewuire('webpack');
+...
+
+plugins:[
+...
+new webpack.optimize.CommonsChunkPlugin({
+	name: ['vendor']   // zostanie dolaczony tylko import z pliku vendor
+}),
+...
+]
+```
