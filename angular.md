@@ -58,3 +58,26 @@ angular.module(''HelloWorld', appDependencies.concat(appModule.map(getModuleName
 		$urlRouterProvider.otherwise('/home')	
 	})
 ```
+
+### ładowanie szablonów html
+
+- importowanie szablonów html w róznych miejscach (routing, przejscia miedzy stanami)
+```
+template: require ('./home/home.html')
+```
+
+- instalacja
+```
+npm install raw-loader
+```
+
+- konfiguracja
+```
+loaders: [
+	{
+		test: /\.html$/,
+		loader: 'raw-loader',
+		exclude: /helpers.absolutePath('src/index.html')/
+	}
+]
+```
