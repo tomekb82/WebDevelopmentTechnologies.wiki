@@ -88,3 +88,24 @@ import Klasa from './someClass.js'
 ```
 
 - ograniczenia: zaimportowane zmienne są tylko do odczytu, możliwe jest tylko nadpisywanie właściwości obiektów
+
+### Klasy
+
+```
+class Company{
+	constructor(name, address){
+		this.name = name;
+		this.address = address;
+	}
+	
+	getName(){
+		return this.name;
+	}
+	
+	get address(){
+		return this.address;
+	}
+}
+
+let company = new Company('nazwa', 'adres')
+```
