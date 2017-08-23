@@ -24,3 +24,27 @@ function f1(name, age=18, country='Polska){
 zamiast age = age || 18
 
 - operator '...' - przekazanie nieograniczonej liczby argumentów
+
+### destruktory: dekompozycja obiektów
+
+```
+let complexObj = {
+	prop1:1,
+	prop2:2,
+	prop3:3
+};
+
+let {prop1, prop2: renamedProp} = complexObj
+
+```
+
+### funkcje lambda
+
+- nie posiada swojego kontekstu, bierze kontekst z obiektu nadrzędnego
+
+```
+() => {return this.name};
+name => {return name};
+(name, surname) => {}return name + ' ' + surname};
+(name, surname) => name + surname;
+```
