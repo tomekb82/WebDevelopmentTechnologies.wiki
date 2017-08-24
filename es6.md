@@ -109,3 +109,43 @@ class Company{
 
 let company = new Company('nazwa', 'adres')
 ```
+
+### dziedziczenie
+
+```
+class MyCompany extends Company{
+	constructor(name, address, number){
+		super(name,address);
+		this.number = number;
+	}
+}
+```
+
+
+### domknięcia (clousures)
+
+- clousure - funkcja która posiada dostęp do zmiennych zadeklarowanych lokalnie w kontekście jej wywołania,
+zmienne są jedynie dostepne przez daną funkcje
+
+- pozwala ustawiac zmienne prywatne
+
+```
+class A {
+
+	constructor(url){
+		const _url = url; // "_" - zmienna prywatna w danym zakresie
+		this.createSearchUrl = function(){  // funkcje tworząca clousure, tylko przez nia mozna sie odowlac do '_url'
+			return _url + '/search/shows';
+		}
+		this.getUrl = function(){
+			return _url;
+		}
+	}
+	
+	getSearchUrl(){
+		return this.createSearchUrl();
+	}
+}
+```
+
+- pozwala tworzyc zmienne tylko do odczytu - metoda getUrl()
