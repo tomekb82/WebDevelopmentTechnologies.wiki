@@ -71,4 +71,5 @@ let obj3 = JSON.parse(JSON.stringify(obj1));
 obj3.params.q = 'c';
 ```
 **kopiowanie plaskich obiektow Object.assign({},obj1)**
+
 **kopiowanie glebokie obiektow: JSON.parse(JSON.stringify(obj1))**
