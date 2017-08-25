@@ -48,3 +48,33 @@ const HomeModule = angular
 	.controller('HomeCtrl', HomeCtrl)
 	.config(...)
 ```
+
+#### testy serwisów
+
+```
+describe('serwis', ()=>{
+
+    let Notofications;
+	beforeEach(()=>{
+		angular.mock.module('myApp');
+		
+		angular.mock.inject((_Notofications_) => {
+			Notofications = _Notofications_;
+		})
+	});
+	
+	it('it should exist', () =>{
+		expect(Notofications).toBeDefined();
+	});
+
+	if('should heve show method', () => {
+		expect(angular.isFunction(Notofications.show)).toBe(true);
+	}));
+	
+	if('should throw exception if msg is empty', () => {
+		const methodWithoutParams = Notifications.show.bind(Notifications);
+		
+		expect(methodWithoutParams).toThrowError('some error message');
+	});
+});
+```
