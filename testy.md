@@ -29,3 +29,53 @@ describe('nazwa testi'), () => {
 
 
 - jasmine, angular-mock, karma(test runner, wiele przegladarek), webpack
+
+### konfiguracja
+
+- narzedzia:
+
+ - angular-mocks
+ - jasmine-core
+ - karma - test tunner
+
+- konfiguracja karma
+
+```
+karma init
+```
+
+dodanie plików
+
+test.bundle.js
+```
+import angular from 'angular';
+
+import mocks from 'angular-mocks';
+
+import app from './app/app.js';
+
+let context = require.context('.', true, /\.spec\.js/); // zwraca obiekt
+
+context.keys().forEach(context);
+```
+
+karma.conf:
+```
+files: [
+	'src/tests.bundle.js'
+],
+
+// przeprocesowanie plikow ES6 przez webpacka
+preprocessors: {
+	'src/tests.bundle.js': ['webpack', 'sourcemap']
+}
+
+webpack: require('./config/webpack.test.js')
+
+```
+
+- package.json
+```
+"test": karma start"
+"test-watch": "karma start --auto-watch --no-single-run"
+```
