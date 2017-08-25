@@ -116,9 +116,25 @@ ngHtml2JsPrepsocessor:{
 ```
 
 ```
+let #scope, searchInput;
+
 beforeEach(()=>{
 	
+angular.mock.module('myApp');
+angular.mock.module('myApp.htmlTemplates');
 
+angular.mock.inject((_$compile_, _$rootScope_, _$timeout_) =>{
+   $scope = _$rootScope_.$new();
+
+   const element = `<search-movie-input></search-movie-input>`;
+   searchInput = _$compile_(element)($scope);
+   $scope.$apply(); 
+});
+
+});
+
+if('shoud exist', () => {
+	expect(searchInput).toBeDefined();
 });
 
 ```
