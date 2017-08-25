@@ -49,7 +49,7 @@ const HomeModule = angular
 	.config(...)
 ```
 
-#### testy serwisów
+### testy serwisów
 
 ```
 describe('serwis', ()=>{
