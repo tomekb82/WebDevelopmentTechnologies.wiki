@@ -78,3 +78,48 @@ describe('serwis', ()=>{
 	});
 });
 ```
+
+
+
+### Testowanie promisow
+
+- w testach promiseow trzeba recznie wywolac cykl digest,
+bo normalnie wyniki sa dostepne dopiero po kolejnym cyklu
+```
+$scope.$apply();
+```
+
+
+### Testowanie dyrektyw
+
+- wymagany pakiet: karma-ng-html2js-preprocessor
+
+- dodajemy do plików oraz preprocesorow pliki html, beda
+procesowane przez plugin ng-html2js
+
+```
+files:[
+...
+'**/*.html'
+]
+
+prepsocessors: {
+
+...
+'**/*.html': ['ng-html2js']
+}
+
+ngHtml2JsPrepsocessor:{
+	stripPrefix: 'src',
+	moduleName: 'myApp.htmlTemplates'
+}
+```
+
+```
+beforeEach(()=>{
+	
+
+});
+
+```
+
