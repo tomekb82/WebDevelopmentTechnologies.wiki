@@ -139,3 +139,35 @@ if('shoud exist', () => {
 
 ```
 
+- izolowany scope: metoda udostepniania metod na zewnątrz w dyrektywach
+
+```
+beforeEach(()=>{
+	...
+	directiveScope = element.isolateScope();
+});
+
+it('...', ()=>{
+	expect(angular.isFunction(directiveScope.onSearchChange)).toBe(true);
+});
+```
+
+- pobieranie elementów z HTML - korzystamy z biblioteki jqLite w angularze
+
+```
+if('', () =>{
+
+	const input = element.find('ipnut');
+
+	spyOn(directiveScope, 'onSearchChange');
+
+	const expectedResult = {
+		...
+	};
+
+	input.val('test').triggerHandler('input');
+
+	expect(directiveScope.onSearchChange).toHaveBeenCalledWith(expectedResult);
+});
+```
+
