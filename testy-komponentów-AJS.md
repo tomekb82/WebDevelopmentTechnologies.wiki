@@ -153,6 +153,7 @@ it('...', ()=>{
 ```
 
 - pobieranie elementów z HTML - korzystamy z biblioteki jqLite w angularze
+(jesli ktos cos wpisze w pole tekstowe to wywolujemy callback)
 
 ```
 if('', () =>{
