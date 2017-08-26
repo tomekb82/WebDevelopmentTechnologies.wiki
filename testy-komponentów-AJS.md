@@ -193,7 +193,6 @@ describe('akcje', ()=>{
 ```
 angular.inject(...$timeout)
 
-```
 it('', ()=>{
 
 	input.val('batman').triggerHandler('input');
