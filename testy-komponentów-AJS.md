@@ -172,3 +172,43 @@ if('', () =>{
 });
 ```
 
+- tworzenie bloków testów jezeli mamy wspolne elementy w testach
+
+```
+describe('akcje', ()=>{
+
+	beforEach(()=>{
+	   // wspolne elementy testow
+	};
+	
+	it(...)
+});
+
+```
+
+#### testowanie z wykorzystaniem timeoutow
+
+- wykorzystujemy serwis $timeout
+
+```
+angular.inject(...$timeout)
+
+```
+it('', ()=>{
+
+	input.val('batman').triggerHandler('input');
+
+	$timeout.flush(100); // ustawiamy czas opoznienia po jakim odpali sie callback
+
+	expect(directiveScope.onSearchChange).not.toHaveBeenCalled();
+});
+```
+
+kod dyrektywy
+```
+ng-model-options="{debounce:300}" // okresla po jakim czasie zmiany z input'a zostana naniesione na model
+```
+
+
+
+
