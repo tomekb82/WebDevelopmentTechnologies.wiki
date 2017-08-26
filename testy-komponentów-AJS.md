@@ -205,6 +205,7 @@ it('', ()=>{
 ```
 
 kod dyrektywy
+
 ```
 ng-model-options="{debounce:300}" // okresla po jakim czasie zmiany z input'a zostana naniesione na model
 ```
