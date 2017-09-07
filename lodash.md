@@ -55,4 +55,18 @@ example: https://github.com/illarionvk/warsawjs-find-duplicates-in-array
 8 // → 75
 ```
 
+### Object Manipulation
+
+```
+1 var item = {"a":{"b":{"c":3}}};
+ 2 
+ 3 _.get(item, 'a.b.c', 3);
+ 4 // → 3
+ 5 
+ 6 _.set(item, 'a.b.c', 5);
+ 7 // → {"a":{"b":{"c":5}}}
+ 8 
+ 9 _.has(item, 'a.b.c.d');
+10 // → false
+```
 
