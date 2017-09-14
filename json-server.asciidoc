@@ -1,0 +1,22 @@
+
+- www: https://github.com/typicode/json-server
+
+- instalacja i iruchomienie
+```
+npm install json-server --save-dev
+
+json-server --watch db.json
+```
+
+- routing
+
+```
+/api/posts # → /posts
+/api/posts/1  # → /posts/1
+/posts/1/show # → /posts/1
+/posts/javascript # → /posts?category=javascript
+/articles?id=1 # → /posts/1
+```
+- kongfiruacja:  json-server.json
+
+
