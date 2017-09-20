@@ -1,5 +1,7 @@
 - weryfikacja komend git www: onlywei.github.io/explain-git-with-d3/#zen
 
+www: https://www.youtube.com/watch?v=RP7-d3ZCdZs
+
 ### polecenia
 
 git init - tworzy nowe repo
@@ -112,5 +114,6 @@ sluzy do uzgadniania tego z w master i naszym branchem
 unikamy operacyjnym, nic nie mówiacych komunikatów w historii gita
 
 ```
+git fetch master
 git rebase master
 ```
