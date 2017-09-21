@@ -9,6 +9,9 @@ Ctrl + E - pokaz ostatnio modyfikowane pliki
 Ctrl + D - kopiowanie linii/ zaznaczonych bloków
 
 ---------------------------------------
+
+Alt + ~ - operacje w repozytorium (commits etc.)
+
 Alt + F7 - przejdz do klasy
 
 Alt + insert - generate
