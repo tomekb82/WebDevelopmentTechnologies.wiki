@@ -18,5 +18,7 @@ Alt + insert - generate
 
 Alt + strzalka w dol/gore - przeskakiwanie po metodach w klasie 
 
+------------------------------------------
+Formatowanie kodu:
 
 Settings-> Editor->Arrangment - ustawianie reguł grupowania metod
