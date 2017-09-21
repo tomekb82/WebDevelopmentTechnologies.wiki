@@ -8,3 +8,5 @@ Ctrl+ Shift + i - pokaz podpup z metodami
 alt + strzalka w dol/gore  - przeskakiwanie po metodach w klasie 
 
 Ctrl + E - pokaz ostatnio modyfikowane pliki
+
+Ctrl + D - kopiowanie linii/ zaznaczonych bloków
