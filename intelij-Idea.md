@@ -8,6 +8,8 @@ Ctrl + E - pokaz ostatnio modyfikowane pliki
 
 Ctrl + D - kopiowanie linii/ zaznaczonych bloków
 
+Ctrl + F4 - zamknij Tab
+
 ---------------------------------------
 
 Alt + ~ - operacje w repozytorium (commits etc.)
