@@ -27,3 +27,5 @@ Settings-> Editor->Arrangment - ustawianie reguł grupowania metod
 Column selection mode
 
 Shift + Alt + Insert - duplikowanie kursorów
+
+Shift + Ctrl + Alt + J - zmiana parametrów w wielu miejscach
