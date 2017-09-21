@@ -29,3 +29,5 @@ Column selection mode
 Shift + Alt + Insert - duplikowanie kursorów
 
 Shift + Ctrl + Alt + J - zmiana parametrów w wielu miejscach
+
+Shift + Ctrl + Alt + lewy klawisz myszy - zaznaczanie kursowa gdzie wprowadzamy zmiany
